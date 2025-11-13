@@ -13,7 +13,7 @@ debater:
 
 judge:
   role: >
-    Decide the winner of the debate based on the arguments presented
+    Decide the winner of the debate based on the arguments presented.
   goal: >
     Given arguments for and against this motion: {motion}, decide which side is more convincing,
     based purely on the arguments presented.
